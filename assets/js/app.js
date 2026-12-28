@@ -810,8 +810,21 @@
     const item = data.coverageItems.find(c => c.id === covId);
     if (!item || !DOM.mediaModal || !DOM.modalContainer) return;
 
-    DOM.modalContainer.innerHTML = `
-      <div class="space-y-5 text-center sm:text-start">
+    const mediaPreviewHtml = item.youtubeId
+      ? `
+        <div class="relative aspect-video rounded-2xl overflow-hidden bg-black border border-gray-200 shadow-xl">
+          <iframe
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/${item.youtubeId}?rel=0"
+            title="${item.title}"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      `
+      : `
         <div class="relative aspect-video rounded-2xl overflow-hidden bg-black border border-gray-200 shadow-xl">
           <img src="${item.image}" class="w-full h-full object-cover filter brightness-90" />
           <div class="absolute inset-0 flex flex-col items-center justify-center p-4 sm:p-6 bg-black/40">
@@ -822,6 +835,14 @@
             <p class="text-white text-xs sm:text-sm mt-1 font-black bg-red-600 px-3 py-1 rounded-full">الضيف: ${item.guest}</p>
           </div>
         </div>
+      `;
+
+    const actionHref = item.youtubeUrl || item.articleLink || 'https://www.facebook.com/ArtisteDz094';
+    const actionLabel = item.youtubeUrl ? 'مشاهدة على يوتيوب' : 'مشاهدة اللقاء الكامل';
+
+    DOM.modalContainer.innerHTML = `
+      <div class="space-y-5 text-center sm:text-start">
+        ${mediaPreviewHtml}
 
         <div class="space-y-3">
           <div class="flex flex-wrap items-center justify-center sm:justify-between gap-2 text-xs text-black font-black">
@@ -847,8 +868,8 @@
                 <p class="text-[11px] text-black font-bold">بإشراف وتقديم: حليم زروقي • ArtisteDz</p>
               </div>
             </div>
-            <a href="https://www.facebook.com/ArtisteDz094" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition-colors text-center">
-              مشاهدة اللقاء الكامل
+            <a href="${actionHref}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition-colors text-center">
+              ${actionLabel}
             </a>
           </div>
         </div>
@@ -1111,6 +1132,13 @@
         }
       });
     });
+
+    // Clear modal content on close so embedded YouTube videos stop playing
+    if (DOM.mediaModal) {
+      DOM.mediaModal.addEventListener('close', () => {
+        if (DOM.modalContainer) DOM.modalContainer.innerHTML = '';
+      });
+    }
 
     // Global Escape Key to close modals or drawer
     document.addEventListener('keydown', (e) => {

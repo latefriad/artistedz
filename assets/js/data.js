@@ -237,6 +237,57 @@ const ArtisteDzData = {
 
     coverageItems: [
       {
+        id: "cov-lynda-sellam",
+        category: "cinema",
+        categoryLabel: "السينما والدراما",
+        tagColor: "ruby",
+        title: "لقاء صحفي مع الفنانة ليندة سلام",
+        guest: "ليندة سلام (Lynda Sellam)",
+        excerpt: "حوار صحفي حصري مع الفنانة الجزائرية ليندة سلام عبر منصة ArtisteDz حول مسيرتها الفنية، أعمالها الدرامية، ورؤيتها للمشهد الفني الجزائري.",
+        date: "حصري ArtisteDz",
+        duration: "يوتيوب",
+        views: "YouTube",
+        image: "assets/images/lynda_sellam.jpg",
+        type: "video",
+        badge: "YOUTUBE INTERVIEW",
+        youtubeId: "Y8C2fxmFPek",
+        youtubeUrl: "https://youtu.be/Y8C2fxmFPek"
+      },
+      {
+        id: "cov-abdelkader-djeriou",
+        category: "cinema",
+        categoryLabel: "السينما والدراما",
+        tagColor: "ruby",
+        title: "لقاء صحفي مع الفنان عبدالقادر جيريو",
+        guest: "عبد القادر جيريو (Abdelkader Djeriou)",
+        excerpt: "لقاء صحفي خاص مع الفنان والممثل الجزائري القدير عبد القادر جيريو على قناة ArtisteDz، يتحدث فيه عن تجاربه السينمائية والتلفزيونية وكواليس أعماله.",
+        date: "حصري ArtisteDz",
+        duration: "يوتيوب",
+        views: "YouTube",
+        image: "assets/images/abdelkader_djeriou.jpg",
+        type: "video",
+        badge: "YOUTUBE INTERVIEW",
+        youtubeId: "FqOIsCzjiIQ",
+        youtubeUrl: "https://youtu.be/FqOIsCzjiIQ"
+      },
+      {
+        id: "cov-chazyl-adlene-bahloul",
+        category: "rap",
+        categoryLabel: "الراب والموسيقى الحضرية",
+        tagColor: "ruby",
+        title: "لقائي مع الفنان chazyl adlene bahloul",
+        guest: "شازيل عدلان بهلول (Chazyl Adlene Bahloul)",
+        excerpt: "حوار حصري مع الفنان Chazyl Adlene Bahloul حول مشاريعه الموسيقية الجديدة، توجهاته الفنية، وتجربته في الساحة الإبداعية.",
+        date: "حصري ArtisteDz",
+        duration: "يوتيوب",
+        views: "YouTube",
+        image: "assets/images/chazyl_adlene_bahloul.jpg",
+        type: "video",
+        badge: "YOUTUBE INTERVIEW",
+        youtubeId: "W6Q4Gl_JErw",
+        youtubeUrl: "https://youtu.be/W6Q4Gl_JErw"
+      },
+      {
         id: "cov-glasses",
         category: "international",
         categoryLabel: "نجوم العالم والعرب",
@@ -586,6 +637,36 @@ const ArtisteDzData = {
         { id: "international", label: "النجوم العرب والدوليين" }
       ],
       artists: [
+        {
+          name: "ليندة سلام",
+          latinName: "Lynda Sellam",
+          category: "cinema",
+          role: "ممثلة وفنانة جزائرية",
+          domain: "سينما ودراما",
+          badge: "لقاء يوتيوب",
+          image: "assets/images/lynda_sellam.jpg",
+          desc: "الفنانة الجزائرية ليندة سلام في لقاء صحفي حصري مع منصة ArtisteDz تناولت فيه مسيرتها وأبرز محطاتها الدرامية."
+        },
+        {
+          name: "عبد القادر جيريو",
+          latinName: "Abdelkader Djeriou",
+          category: "cinema",
+          role: "ممثل وفنان جزائري",
+          domain: "تمثيل وسينما",
+          badge: "لقاء يوتيوب",
+          image: "assets/images/abdelkader_djeriou.jpg",
+          desc: "النجم الجزائري عبد القادر جيريو في لقاء صحفي خاص على قناة ArtisteDz حول أعماله الفنية وتجربته في التمثيل."
+        },
+        {
+          name: "Chazyl Adlene Bahloul",
+          latinName: "Chazyl Adlene Bahloul",
+          category: "rap",
+          role: "فنان وموسيقي جزائري",
+          domain: "موسيقى وإبداع",
+          badge: "لقاء يوتيوب",
+          image: "assets/images/chazyl_adlene_bahloul.jpg",
+          desc: "الفنان شازيل عدلان بهلول في حوار حصري مع حليم زروقي ومنصة ArtisteDz حول جديده الفني."
+        },
         {
           name: "عبد القادر شاعو",
           latinName: "Abdelkader Chaou",

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حوار حصري | ArtisteDz - حليم زروقي</title>
+  <meta name="description" content="حوار حصري على منصة ArtisteDz بقيادة الإعلامي والناقد السينمائي حليم زروقي." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@500;700;900&family=Inter:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800,900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#e50914',
+              white: '#ffffff',
+              paper: '#faf9f6',
+              black: '#000000'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body class="bg-white text-black antialiased selection:bg-red-600 selection:text-white overflow-x-hidden">
+
+  <!-- Editorial Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-200">
+    <div class="h-0.5 w-full bg-gradient-to-r from-red-600 via-red-500 to-red-600"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 sm:h-20 gap-4">
+
+        <!-- Brand Logo -->
+        <a href="index.html" class="flex items-center gap-3 group flex-shrink-0">
+          <div class="relative w-10 h-10 rounded-xl bg-red-600 p-2 flex items-center justify-center group-hover:bg-black transition-colors shadow-md shadow-red-600/20">
+            <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" fill="#ffffff"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2" stroke="#ffffff"></path>
+              <line x1="12" y1="19" x2="12" y2="22" stroke="#ffffff"></line>
+              <line x1="8" y1="22" x2="16" y2="22" stroke="#ffffff"></line>
+            </svg>
+            <span class="absolute -bottom-1 -right-1 w-2.5 h-2.5 rounded-full bg-red-500 border-2 border-white animate-pulse"></span>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <span class="text-xl sm:text-2xl font-black tracking-tight text-black font-editorial group-hover:text-red-600 transition-colors">ArtisteDz</span>
+              <span class="text-[9px] px-1.5 py-0.5 rounded bg-red-600 text-white font-black tracking-widest uppercase">PRESS</span>
+            </div>
+            <span class="text-[10px] text-black font-bold hidden sm:block">حليم زروقي • Halim Zerrouki</span>
+          </div>
+        </a>
+
+        <!-- Center Back Links -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-black text-black">
+          <a href="index.html" class="nav-editorial-link py-2 text-black hover:text-red-600 transition-colors" data-label="home">الرئيسية</a>
+          <a href="index.html#coverage" class="nav-editorial-link py-2 text-black hover:text-red-600 transition-colors" data-label="allInterviews">جميع الحوارات</a>
+          <a href="index.html#artists" class="nav-editorial-link py-2 text-black hover:text-red-600 transition-colors" data-label="artists">الفنانون</a>
+          <a href="index.html#contact" class="nav-editorial-link py-2 text-black hover:text-red-600 transition-colors" data-label="contact">حجز التغطيات</a>
+        </nav>
+
+        <!-- Right Controls -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <div class="flex items-center bg-[#faf9f6] border border-gray-300 rounded-lg p-0.5 text-[11px] font-black">
+            <button onclick="setInterviewLang('ar')" data-lang-btn="ar" class="px-2 py-1 rounded-md transition-all font-black text-black cursor-pointer">AR</button>
+            <button onclick="setInterviewLang('fr')" data-lang-btn="fr" class="px-2 py-1 rounded-md transition-all font-black text-black cursor-pointer">FR</button>
+            <button onclick="setInterviewLang('en')" data-lang-btn="en" class="px-2 py-1 rounded-md transition-all font-black text-black cursor-pointer">EN</button>
+          </div>
+          <a href="index.html#coverage" class="btn-brand-red px-3.5 py-2 rounded-lg text-xs font-black text-white shadow-sm" data-label="backBtn">
+            ← كل الحوارات
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Single Interview Content -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10">
+
+    <!-- Interview Header (Centered Writer Home 4 Style) -->
+    <div id="interviewHeader" class="text-center space-y-4"></div>
+
+    <!-- Video / Media Stage -->
+    <div id="interviewMedia" class="rounded-3xl overflow-hidden border border-gray-200 shadow-2xl bg-black"></div>
+
+    <!-- Shareable Link & Social Share Bar -->
+    <section class="p-5 sm:p-6 rounded-2xl bg-[#faf9f6] border border-gray-200 space-y-4">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div class="text-center sm:text-start">
+          <h2 class="text-base sm:text-lg font-black text-black font-editorial" data-label="shareTitle">مشاركة رابط الحوار المباشر مع الفنان</h2>
+          <p class="text-xs text-black font-medium" data-label="shareDesc">انسخ الرابط أدناه لمشاركته مباشرة مع الفنان أو على منصات التواصل الاجتماعي</p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <button id="copyLinkBtn" onclick="copyInterviewUrl()" class="btn-brand-red px-4 py-2.5 rounded-xl text-xs font-black text-white flex items-center gap-2 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+            <span data-label="copyBtn">نسخ الرابط</span>
+          </button>
+          <a id="whatsappShareBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-black text-black hover:bg-black hover:text-white text-xs font-black transition-colors">
+            WhatsApp
+          </a>
+          <a id="facebookShareBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-white border border-black text-black hover:bg-blue-600 hover:border-blue-600 hover:text-white text-xs font-black transition-colors">
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <!-- Direct URL Display Box -->
+      <div class="flex items-center gap-2 bg-white border border-gray-300 rounded-xl px-3.5 py-2.5">
+        <input id="shareUrlInput" type="text" readonly class="w-full bg-transparent text-xs sm:text-sm font-mono font-bold text-black focus:outline-none select-all" dir="ltr" />
+      </div>
+    </section>
+
+    <!-- Editorial Details & Journalist Credit -->
+    <section id="interviewBody" class="space-y-6"></section>
+
+    <!-- More Interviews Grid -->
+    <section class="pt-10 border-t border-gray-200 space-y-6">
+      <div class="text-center space-y-2">
+        <div class="writer-subtitle text-xs sm:text-sm font-black uppercase tracking-widest text-red-600">ARTISTEDZ ARCHIVES</div>
+        <h2 class="writer-title text-2xl sm:text-3xl font-black text-black font-editorial" data-label="moreTitle">حوارات وتغطيات أخرى</h2>
+      </div>
+      <div id="moreInterviewsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#faf9f6] border-t border-gray-200 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
+      <p class="text-sm font-black text-black font-editorial">ArtisteDz — حليم زروقي (Halim Zerrouki)</p>
+      <p class="text-xs text-black font-bold">كل المقالات والحوارات هي عبارة عن لقاءات حصرية تابعة لـ ArtisteDZ مع الفنانين</p>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="fixed bottom-6 right-6 z-50 space-y-2"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script>
+    (function () {
+      let currentLang = localStorage.getItem('artistedz_lang') || 'ar';
+
+      const uiLabels = {
+        ar: {
+          home: 'الرئيسية',
+          allInterviews: 'جميع الحوارات',
+          artists: 'الفنانون',
+          contact: 'حجز التغطيات',
+          backBtn: '← كل الحوارات',
+          shareTitle: 'مشاركة رابط الحوار المباشر مع الفنان',
+          shareDesc: 'انسخ الرابط أدناه لمشاركته مباشرة مع الفنان أو على منصات التواصل الاجتماعي',
+          copyBtn: 'نسخ الرابط',
+          copied: 'تم نسخ رابط الحوار بنجاح!',
+          moreTitle: 'حوارات وتغطيات أخرى',
+          guestPrefix: 'الضيف:',
+          journalistRole: 'إعداد ومحاورة: حليم زروقي',
+          platformDesc: 'الجريدة الإلكترونية ومنصة ArtisteDz الرسمية',
+          watchExternal: 'مشاهدة على يوتيوب / المصدر',
+          watchFb: 'حساب ArtisteDz على فيسبوك'
+        },
+        fr: {
+          home: 'Accueil',
+          allInterviews: 'Toutes les Interviews',
+          artists: 'Artistes',
+          contact: 'Réserver',
+          backBtn: '← Toutes les Interviews',
+          shareTitle: 'Partager le lien direct de cette interview',
+          shareDesc: 'Copiez le lien ci-dessous pour le partager directement avec l’artiste ou sur les réseaux sociaux',
+          copyBtn: 'Copier le lien',
+          copied: 'Lien copié avec succès !',
+          moreTitle: 'Autres Interviews & Couvertures',
+          guestPrefix: 'Invité :',
+          journalistRole: 'Interviewé par : Halim Zerrouki',
+          platformDesc: 'Journal numérique officiel ArtisteDz',
+          watchExternal: 'Regarder sur YouTube / Source',
+          watchFb: 'Page Facebook ArtisteDz'
+        },
+        en: {
+          home: 'Home',
+          allInterviews: 'All Interviews',
+          artists: 'Artists',
+          contact: 'Book Coverage',
+          backBtn: '← All Interviews',
+          shareTitle: 'Share Direct Interview Link',
+          shareDesc: 'Copy the link below to share this interview directly with the artist or on social media',
+          copyBtn: 'Copy Link',
+          copied: 'Interview link copied!',
+          moreTitle: 'More Exclusive Interviews',
+          guestPrefix: 'Guest:',
+          journalistRole: 'Interviewed by: Halim Zerrouki',
+          platformDesc: 'Official ArtisteDz Digital Journal',
+          watchExternal: 'Watch on YouTube / Source',
+          watchFb: 'ArtisteDz on Facebook'
+        }
+      };
+
+      function getInterviewId() {
+        const params = new URLSearchParams(window.location.search);
+        return params.get('id');
+      }
+
+      function findInterview(id) {
+        const items = ArtisteDzData.ar.coverageItems || [];
+        if (!id) return items[0];
+        return items.find(c => c.id === id) || items[0];
+      }
+
+      function showToast(message) {
+        const container = document.getElementById('toastContainer');
+        if (!container) return;
+        const toast = document.createElement('div');
+        toast.className = 'toast-notice bg-black text-white px-5 py-3 rounded-xl shadow-2xl border-l-4 border-red-600 text-xs font-black';
+        toast.textContent = message;
+        container.appendChild(toast);
+        setTimeout(() => toast.remove(), 3000);
+      }
+
+      window.copyInterviewUrl = function () {
+        const input = document.getElementById('shareUrlInput');
+        if (!input) return;
+        const url = input.value;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(() => {
+            showToast(uiLabels[currentLang].copied);
+          });
+        } else {
+          input.select();
+          document.execCommand('copy');
+          showToast(uiLabels[currentLang].copied);
+        }
+      };
+
+      window.setInterviewLang = function (lang) {
+        currentLang = lang;
+        localStorage.setItem('artistedz_lang', lang);
+        renderPage();
+      };
+
+      function renderPage() {
+        const labels = uiLabels[currentLang] || uiLabels.ar;
+        const html = document.documentElement;
+        html.lang = currentLang;
+        html.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+        document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+          const active = btn.getAttribute('data-lang-btn') === currentLang;
+          btn.classList.toggle('bg-red-600', active);
+          btn.classList.toggle('text-white', active);
+          btn.classList.toggle('text-black', !active);
+        });
+
+        document.querySelectorAll('[data-label]').forEach(el => {
+          const key = el.getAttribute('data-label');
+          if (labels[key]) el.textContent = labels[key];
+        });
+
+        const item = findInterview(getInterviewId());
+        if (!item) return;
+
+        document.title = `${item.title} | ArtisteDz`;
+
+        document.getElementById('interviewHeader').innerHTML = `
+          <div class="writer-subtitle text-xs sm:text-sm font-black uppercase tracking-widest text-red-600">
+            ${item.categoryLabel}
+          </div>
+          <h1 class="writer-title text-2xl sm:text-4xl lg:text-5xl font-black text-black font-editorial leading-tight max-w-4xl mx-auto">
+            ${item.title}
+          </h1>
+          <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-black text-black pt-1">
+            <span class="badge-red">${labels.guestPrefix} ${item.guest}</span>
+            <span>📅 ${item.date}</span>
+            <span>•</span>
+            <span class="font-mono">⏱️ ${item.duration}</span>
+            <span>•</span>
+            <span class="font-mono">👁️ ${item.views}</span>
+          </div>
+        `;
+
+        const mediaEl = document.getElementById('interviewMedia');
+        if (item.youtubeId) {
+          mediaEl.innerHTML = `
+            <div class="aspect-video w-full">
+              <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/${item.youtubeId}?rel=0"
+                title="${item.title}"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
+          `;
+        } else {
+          const extLink = item.articleLink || 'https://www.facebook.com/ArtisteDz094';
+          mediaEl.innerHTML = `
+            <a href="${extLink}" target="_blank" rel="noopener noreferrer" class="relative block aspect-video w-full group">
+              <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity" />
+              <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center p-6 text-center">
+                <div class="w-16 h-16 rounded-full bg-red-600 text-white flex items-center justify-center shadow-2xl play-btn-pulse mb-3">
+                  <svg class="w-7 h-7 fill-current translate-x-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <span class="text-white font-black text-sm sm:text-base bg-black/70 px-4 py-2 rounded-full border border-white/20">${labels.watchExternal}</span>
+              </div>
+            </a>
+          `;
+        }
+
+        const shareUrl = window.location.href;
+        document.getElementById('shareUrlInput').value = shareUrl;
+        document.getElementById('whatsappShareBtn').href = `https://wa.me/?text=${encodeURIComponent(item.title + ' - ' + shareUrl)}`;
+        document.getElementById('facebookShareBtn').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+
+        const externalUrl = item.youtubeUrl || item.articleLink || 'https://www.facebook.com/ArtisteDz094';
+        document.getElementById('interviewBody').innerHTML = `
+          <div class="writer-pullquote space-y-4">
+            <p class="text-base sm:text-lg text-black font-bold leading-relaxed">${item.excerpt}</p>
+            <p class="text-xs sm:text-sm text-red-600 font-black">«كل المقالات والحوارات هي عبارة عن لقاءات حصرية تابعة لـ ArtisteDZ مع الفنانين»</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+            <div class="flex items-center gap-3.5">
+              <div class="w-14 h-14 rounded-full overflow-hidden border-2 border-red-600 flex-shrink-0">
+                <img src="assets/images/halim_zerrouki_profile.jpg" alt="Halim Zerrouki" class="w-full h-full object-cover" />
+              </div>
+              <div>
+                <p class="text-sm font-black text-black">${labels.journalistRole}</p>
+                <p class="text-xs text-black font-bold">${labels.platformDesc}</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-2.5 w-full sm:w-auto">
+              <a href="${externalUrl}" target="_blank" rel="noopener noreferrer" class="btn-brand-red px-4 py-2.5 rounded-xl text-xs font-black text-white">
+                ${labels.watchExternal}
+              </a>
+              <a href="https://www.facebook.com/ArtisteDz094" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-black text-black hover:bg-black hover:text-white text-xs font-black transition-colors">
+                ${labels.watchFb}
+              </a>
+            </div>
+          </div>
+        `;
+
+        const others = (ArtisteDzData.ar.coverageItems || []).filter(c => c.id !== item.id).slice(0, 6);
+        document.getElementById('moreInterviewsGrid').innerHTML = others.map(other => `
+          <a href="interview.html?id=${encodeURIComponent(other.id)}" class="writer-card overflow-hidden flex flex-col group border border-gray-200 hover:border-red-600 transition-all bg-white shadow-sm">
+            <div class="relative aspect-video overflow-hidden bg-gray-100 img-zoom-container">
+              <img src="${other.image}" alt="${other.title}" class="w-full h-full object-cover img-zoom-target" />
+              <div class="absolute bottom-2 inset-x-2 flex items-center justify-between">
+                <span class="badge-red text-[10px] font-black">${other.categoryLabel}</span>
+              </div>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between space-y-2 text-center">
+              <span class="text-xs font-black text-red-600">${other.guest}</span>
+              <h3 class="text-sm font-black text-black group-hover:text-red-600 transition-colors line-clamp-2 font-editorial">${other.title}</h3>
+              <span class="text-[11px] font-mono font-black text-black pt-2 border-t border-gray-100">interview.html?id=${other.id}</span>
+            </div>
+          </a>
+        `).join('');
+      }
+
+      document.addEventListener('DOMContentLoaded', renderPage);
+    })();
+  </script>
+</body>
+</html>

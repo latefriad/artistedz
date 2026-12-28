@@ -581,6 +581,9 @@
           <!-- Footer Metadata in Pure Black Words -->
           <div class="pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-black font-black">
             <span>📅 ${item.date}</span>
+            <a href="interview.html?id=${encodeURIComponent(item.id)}" onclick="event.stopPropagation()" class="text-red-600 hover:underline font-black flex items-center gap-1" title="رابط الحوار المباشر للمشاركة">
+              <span>🔗 مشاركة</span>
+            </a>
             <span class="font-mono">👁️ ${item.views}</span>
           </div>
 
@@ -868,9 +871,14 @@
                 <p class="text-[11px] text-black font-bold">بإشراف وتقديم: حليم زروقي • ArtisteDz</p>
               </div>
             </div>
-            <a href="${actionHref}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition-colors text-center">
-              ${actionLabel}
-            </a>
+            <div class="flex flex-wrap items-center justify-center gap-2 w-full sm:w-auto">
+              <a href="interview.html?id=${encodeURIComponent(item.id)}" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-black hover:bg-gray-800 text-white text-xs font-black transition-colors text-center">
+                🔗 صفحة الحوار للمشاركة
+              </a>
+              <a href="${actionHref}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition-colors text-center">
+                ${actionLabel}
+              </a>
+            </div>
           </div>
         </div>
       </div>

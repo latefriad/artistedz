@@ -322,23 +322,6 @@ const ArtisteDzData = {
         youtubeUrl: "https://youtu.be/WW5_4gMExrY"
       },
       {
-        id: "cov-riad-bouroubaz",
-        category: "rap",
-        categoryLabel: "الراب والموسيقى الحضرية",
-        tagColor: "ruby",
-        title: "حواري مع الرابور رياض بوروباز",
-        guest: "رياض بوروباز (Riad Bouroubaz)",
-        excerpt: "لقاء خاص مع الرابور رياض بوروباز على قناة ArtisteDz حول أعماله في ساحة الراب الجزائري وتطلعاته الفنية.",
-        date: "حصري ArtisteDz",
-        duration: "يوتيوب",
-        views: "YouTube",
-        image: "assets/images/yt_i2Ps01ANwqs.jpg",
-        type: "video",
-        badge: "YOUTUBE INTERVIEW",
-        youtubeId: "i2Ps01ANwqs",
-        youtubeUrl: "https://youtu.be/i2Ps01ANwqs"
-      },
-      {
         id: "cov-oudini-sevilla",
         category: "theatre",
         categoryLabel: "المسرح والمهرجانات",

@@ -643,6 +643,23 @@ const ArtisteDzData = {
         badge: "YOUTUBE INTERVIEW",
         youtubeId: "BtBGIKXHeMo",
         youtubeUrl: "https://youtu.be/BtBGIKXHeMo"
+      },
+      {
+        id: "cov-mourad-djaafri-yt",
+        category: "cinema",
+        categoryLabel: "السينما والدراما",
+        tagColor: "ruby",
+        title: "حوار مع الفنان مراد جعفري",
+        guest: "مراد جعفري (Mourad Djaafri)",
+        excerpt: "لقاء صحفي حصري مع الفنان القدير مراد جعفري على قناة ArtisteDz حول مسيرته الفنية وأبرز أعماله في السينما والتلفزيون.",
+        date: "حصري ArtisteDz",
+        duration: "يوتيوب",
+        views: "YouTube",
+        image: "assets/images/yt_olUvP5Ptirw.jpg",
+        type: "video",
+        badge: "YOUTUBE INTERVIEW",
+        youtubeId: "olUvP5Ptirw",
+        youtubeUrl: "https://youtu.be/olUvP5Ptirw"
       }
     ],
 
